@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="../bootstrap.css">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script src="../JS/js.js" defer></script>
+  <title>Home</title>
+</head>
+
+<body class="main-body">
+  <header >
+    <div class="menu">
+      <nav>
+        <p><strong id="logo">I</strong>mene Ellouze</p>
+        <ul>
+          <li><a  href="../index.html"><strong>Home</strong> </a></li>
+          <li><a href="../Html/aboutme.html"><strong>About me</strong></a></li>
+          <li><a href="../Html/education.html"><strong>Education</strong></a></li>
+          <li><a href="../Html/experiences.html"><strong>Experience</strong></a></li>
+          <li> <a href="../Html/skills.html"><strong>Skill</strong></a></li>
+          <li><a href="../Html/reviews.html"><strong>Review</strong></a></li>
+          <li><a id="menu_actuel" href="../Html/quiz.html"><strong>Quiz</strong></a></li>
+          <li><a href="../Html/contact.html"><strong>Contact</strong></a></li>
+
+
+        </ul>
+      </nav>
+    </div>
+
+  </header>
+<main class="section">
+  <h1 class="section-title">Personal Website Quiz</h1>
+
+  <form id="quizForm" class="card">
+
+    <h5 class="questions">1. What is my full name?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q1" value="Imene Ellouze"> Imene Ellouze<br>
+      <input type="radio" name="q1" value="Imen Ellouz"> Imen Ellouz<br>
+    </div>
+
+    <h5 class="questions">2. My field of study is?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q2" value="Medicine"> Medicine<br>
+      <input type="radio" name="q2" value="Computer Engineering"> Computer Engineering<br>
+    </div>
+
+    <h5 class="questions">3. Where do I study now?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q3" value="IIT Sfax"> IIT Sfax<br>
+      <input type="radio" name="q3" value="ISIMS Sousse"> ISIMS Sousse<br>
+    </div>
+
+    <h5 class="questions">4. My Bachelor's degree specialization was?</h5>
+
+    <div class="answers">
+        <input type="radio" name="q4" value="Big Data & Data Analysis"> Big Data & Data Analysis<br>
+        <input type="radio" name="q4" value="Networks"> Networks<br>
+    </div>
+
+    <h5 class="questions">5. Which language do I use for web development?</h5>
+
+    <div class="answers">
+        <input type="radio" name="q5" value="Laravel"> Laravel<br>
+        <input type="radio" name="q5" value="C++ only"> C++ only<br>
+    </div>
+
+    <h5 class="questions">6. My internship was at?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q6" value="PRIMATEC Engineering"> PRIMATEC Engineering<br>
+      <input type="radio" name="q6" value="Google"> Google<br>
+    </div>
+
+    <h5 class="questions">7. My end-of-studies project was about?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q7" value="Pneumonia detection using Deep Learning"> Pneumonia detection using Deep Learning<br>
+      <input type="radio" name="q7" value="Mobile games"> Mobile games<br>
+    </div>
+
+    <h5 class="questions">8. Which tool did I use during my internship?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q8" value="Ansible"> Ansible<br>
+      <input type="radio" name="q8" value="Docker only"> Docker only<br>
+    </div>
+
+    <h5 class="questions">9. Where am I located?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q9" value="Sfax, Tunisia"> Sfax, Tunisia<br>
+      <input type="radio" name="q9" value="Tunis, Tunisia"> Tunis, Tunisia<br>
+    </div>
+
+    <h5 class="questions">10. What am I passionate about?</h5>
+
+    <div class="answers">
+      <input type="radio" name="q10" value="Software development & AI"> Software development & AI<br>
+      <input type="radio" name="q10" value="Cooking only"> Cooking only<br>
+    </div>
+
+    <br>
+    <button type="button" class="btn btn-primary" onclick="calculateScore()">
+      Submit Quiz
+    </button>
+    <div class="result">
+    <p id="score"></p>
+    <div id="answers"></div>
+    </div>
+  </form>
+</main>
+  <footer>
+    Address: Route Lafrane, Km 3, Sfax, Tunisia<br>
+    Phone: +216 20 566 420<br>
+    Email: imen.ellouze111@gmail.com
+  </footer>
+</body>
+
+</html>
